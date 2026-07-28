@@ -1,0 +1,23 @@
+image: node:20
+
+stages:
+  - test
+  - build
+  - deploy
+
+test:
+  stage: test
+  script:
+    - npm install
+    - cd client
+    - npm install
+
+build:
+  stage: build
+  script:
+    - echo "Build Completado..."
+
+deploy:
+  stage: deploy
+  script:
+    - echo "Deploy Completado..."
